@@ -35,7 +35,7 @@ def main():
     # Read it back: the copy in /output must be byte-identical.
     if open(target, "rb").read() != data:
         sys.exit("the written entry.png differs from the committed one")
-    print(f"wrote {target} ({len(data)} bytes)")
+    print(f"wrote {target} ({len(data)} bytes, {width}x{height})")
 
 
 if __name__ == "__main__":
